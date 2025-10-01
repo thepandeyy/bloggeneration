@@ -1,0 +1,1 @@
+<!-- You can test the API by sending POST requests to http://localhost:8000/blogs -->
